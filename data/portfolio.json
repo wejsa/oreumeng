@@ -186,6 +186,15 @@
           "width": 1081,
           "height": 1920,
           "order": 11
+        },
+        {
+          "id": "img_01M8V9X203TKWJ3Y61MWESBXM8",
+          "file": "images/portfolio/01K00000000000000000000002/img_01M8V9X203TKWJ3Y61MWESBXM8.webp",
+          "alt": "필터 하우징 크린부스",
+          "caption": "필터 하우징 크린부스",
+          "width": 1920,
+          "height": 1080,
+          "order": 12
         }
       ]
     },
@@ -287,6 +296,15 @@
           "width": 1920,
           "height": 1920,
           "order": 4
+        },
+        {
+          "id": "img_01M8VA02W7JN2NGTQPDNXSH2VG",
+          "file": "images/portfolio/01K00000000000000000000004/img_01M8VA02W7JN2NGTQPDNXSH2VG.webp",
+          "alt": "STRIP_DOOR",
+          "caption": "STRIP_DOOR",
+          "width": 1920,
+          "height": 1440,
+          "order": 5
         }
       ]
     },
@@ -342,8 +360,17 @@
       "categoryId": "field-mx62fv7u-b9u",
       "order": 6,
       "published": true,
-      "coverImageId": "img_01M8V9FW3PEDNDVA3MADRAJKX8",
+      "coverImageId": "img_01M8V9NM49PCX5TEY8QCE8MHHR",
       "images": [
+        {
+          "id": "img_01M8V9NM49PCX5TEY8QCE8MHHR",
+          "file": "images/portfolio/01M8V9DS6FKG6109DR7NEGY1KG/img_01M8V9NM49PCX5TEY8QCE8MHHR.webp",
+          "alt": "계단설치",
+          "caption": "계단설치",
+          "width": 1081,
+          "height": 1920,
+          "order": 1
+        },
         {
           "id": "img_01M8V9FW3PEDNDVA3MADRAJKX8",
           "file": "images/portfolio/01M8V9DS6FKG6109DR7NEGY1KG/img_01M8V9FW3PEDNDVA3MADRAJKX8.webp",
@@ -351,7 +378,7 @@
           "caption": "계단설치",
           "width": 1440,
           "height": 1920,
-          "order": 1
+          "order": 2
         },
         {
           "id": "img_01M8V9G91PR69G7R24BDN0KB3M",
@@ -360,7 +387,16 @@
           "caption": "수직 사다리 설치",
           "width": 1440,
           "height": 1920,
-          "order": 2
+          "order": 3
+        },
+        {
+          "id": "img_01M8V9Q56Z0YJAJPZ613WQ29BF",
+          "file": "images/portfolio/01M8V9DS6FKG6109DR7NEGY1KG/img_01M8V9Q56Z0YJAJPZ613WQ29BF.webp",
+          "alt": "크린락카",
+          "caption": "크린락카",
+          "width": 1920,
+          "height": 1081,
+          "order": 4
         }
       ]
     }
