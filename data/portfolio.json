@@ -35,8 +35,17 @@
       "categoryId": "field-msade3zu-cni",
       "order": 1,
       "published": true,
-      "coverImageId": "img_ceiling_02",
+      "coverImageId": "img_01M8V8QZ8121XF44Z9NTTV5RN3",
       "images": [
+        {
+          "id": "img_01M8V8QZ8121XF44Z9NTTV5RN3",
+          "file": "images/portfolio/01K00000000000000000000001/img_01M8V8QZ8121XF44Z9NTTV5RN3.webp",
+          "alt": "천장 실링 시공",
+          "caption": "천장 실링 시공",
+          "width": 1920,
+          "height": 1440,
+          "order": 1
+        },
         {
           "id": "img_ceiling_02",
           "file": "images/portfolio/01K00000000000000000000001/img_ceiling_02.webp",
@@ -44,7 +53,7 @@
           "caption": "천장 실링 시공",
           "width": 1920,
           "height": 896,
-          "order": 1
+          "order": 2
         },
         {
           "id": "img_ceiling_03",
@@ -53,7 +62,7 @@
           "caption": "천장 실링 시공",
           "width": 1920,
           "height": 748,
-          "order": 2
+          "order": 3
         },
         {
           "id": "img_ceiling_01",
@@ -62,7 +71,7 @@
           "caption": "천장 실링 시공",
           "width": 1920,
           "height": 896,
-          "order": 3
+          "order": 4
         }
       ]
     },
@@ -72,11 +81,11 @@
       "categoryId": "field-msads404-15oe",
       "order": 2,
       "published": true,
-      "coverImageId": "img_cleanroom_01",
+      "coverImageId": "img_cleanroom_02",
       "images": [
         {
-          "id": "img_cleanroom_01",
-          "file": "images/portfolio/01K00000000000000000000002/img_cleanroom_01.webp",
+          "id": "img_cleanroom_02",
+          "file": "images/portfolio/01K00000000000000000000002/img_cleanroom_02.webp",
           "alt": "크린부스 시공",
           "caption": "크린부스 시공",
           "width": 1920,
@@ -84,8 +93,8 @@
           "order": 1
         },
         {
-          "id": "img_cleanroom_02",
-          "file": "images/portfolio/01K00000000000000000000002/img_cleanroom_02.webp",
+          "id": "img_cleanroom_01",
+          "file": "images/portfolio/01K00000000000000000000002/img_cleanroom_01.webp",
           "alt": "크린부스 시공",
           "caption": "크린부스 시공",
           "width": 1920,
@@ -145,6 +154,24 @@
           "width": 1081,
           "height": 1920,
           "order": 8
+        },
+        {
+          "id": "img_01M8V8WDMZP0XYHJ8CNYVJC4D2",
+          "file": "images/portfolio/01K00000000000000000000002/img_01M8V8WDMZP0XYHJ8CNYVJC4D2.webp",
+          "alt": "대형 크린부스",
+          "caption": "대형 크린부스",
+          "width": 1440,
+          "height": 1920,
+          "order": 9
+        },
+        {
+          "id": "img_01M8V9CEMXPP8A5PZJYD6NAGH0",
+          "file": "images/portfolio/01K00000000000000000000002/img_01M8V9CEMXPP8A5PZJYD6NAGH0.webp",
+          "alt": "대형 크린부스",
+          "caption": "대형 크린부스",
+          "width": 1440,
+          "height": 1920,
+          "order": 10
         }
       ]
     },
@@ -154,8 +181,17 @@
       "categoryId": "field-msads404-1b3g",
       "order": 3,
       "published": true,
-      "coverImageId": "img_pannel_01",
+      "coverImageId": "img_01M8V9AG44VJDC5QCY09XED7QD",
       "images": [
+        {
+          "id": "img_01M8V9AG44VJDC5QCY09XED7QD",
+          "file": "images/portfolio/01K00000000000000000000003/img_01M8V9AG44VJDC5QCY09XED7QD.webp",
+          "alt": "판넬타입 시공",
+          "caption": "판넬타입 시공",
+          "width": 1920,
+          "height": 1081,
+          "order": 1
+        },
         {
           "id": "img_pannel_01",
           "file": "images/portfolio/01K00000000000000000000003/img_pannel_01.webp",
@@ -163,7 +199,7 @@
           "caption": "판넬타입 시공",
           "width": 1920,
           "height": 1081,
-          "order": 1
+          "order": 2
         },
         {
           "id": "img_pannel_02",
@@ -172,7 +208,7 @@
           "caption": "판넬타입 시공",
           "width": 1920,
           "height": 1440,
-          "order": 2
+          "order": 3
         },
         {
           "id": "img_pannel_03",
@@ -181,7 +217,7 @@
           "caption": "판넬타입 시공",
           "width": 1440,
           "height": 1920,
-          "order": 3
+          "order": 4
         },
         {
           "id": "img_pannel_04",
@@ -190,7 +226,7 @@
           "caption": "판넬타입 시공",
           "width": 1920,
           "height": 896,
-          "order": 4
+          "order": 5
         }
       ]
     },
@@ -200,8 +236,17 @@
       "categoryId": "field-msads404-ot8",
       "order": 4,
       "published": true,
-      "coverImageId": "img_curtain_03",
+      "coverImageId": "img_01M8V95ZCNYGSDW4PWFKZKT2X3",
       "images": [
+        {
+          "id": "img_01M8V95ZCNYGSDW4PWFKZKT2X3",
+          "file": "images/portfolio/01K00000000000000000000004/img_01M8V95ZCNYGSDW4PWFKZKT2X3.webp",
+          "alt": "FOLDING_CURTAIN",
+          "caption": "FOLDING_CURTAIN",
+          "width": 1920,
+          "height": 1440,
+          "order": 1
+        },
         {
           "id": "img_curtain_03",
           "file": "images/portfolio/01K00000000000000000000004/img_curtain_03.webp",
@@ -209,7 +254,7 @@
           "caption": "커튼 설치 시공",
           "width": 1920,
           "height": 748,
-          "order": 1
+          "order": 2
         },
         {
           "id": "img_curtain_01",
@@ -218,7 +263,7 @@
           "caption": "커튼 설치 시공",
           "width": 1920,
           "height": 1920,
-          "order": 2
+          "order": 3
         },
         {
           "id": "img_curtain_02",
@@ -227,7 +272,7 @@
           "caption": "커튼 설치 시공",
           "width": 1920,
           "height": 1920,
-          "order": 3
+          "order": 4
         }
       ]
     },
