@@ -26,6 +26,11 @@
       "id": "field-msads404-lmi",
       "label": "파티션",
       "order": 5
+    },
+    {
+      "id": "field-mx62fv7u-b9u",
+      "label": "기타",
+      "order": 6
     }
   ],
   "cases": [
@@ -172,6 +177,15 @@
           "width": 1440,
           "height": 1920,
           "order": 10
+        },
+        {
+          "id": "img_01M8V9HFN55JA7X1XQZHVXN99R",
+          "file": "images/portfolio/01K00000000000000000000002/img_01M8V9HFN55JA7X1XQZHVXN99R.webp",
+          "alt": "암실 크린부스",
+          "caption": "암실 크린부스",
+          "width": 1081,
+          "height": 1920,
+          "order": 11
         }
       ]
     },
@@ -310,6 +324,34 @@
           "width": 1920,
           "height": 748,
           "order": 3
+        }
+      ]
+    },
+    {
+      "id": "01M8V9DS6FKG6109DR7NEGY1KG",
+      "title": "기타",
+      "categoryId": "field-mx62fv7u-b9u",
+      "order": 6,
+      "published": true,
+      "coverImageId": "img_01M8V9FW3PEDNDVA3MADRAJKX8",
+      "images": [
+        {
+          "id": "img_01M8V9FW3PEDNDVA3MADRAJKX8",
+          "file": "images/portfolio/01M8V9DS6FKG6109DR7NEGY1KG/img_01M8V9FW3PEDNDVA3MADRAJKX8.webp",
+          "alt": "계단설치",
+          "caption": "계단설치",
+          "width": 1440,
+          "height": 1920,
+          "order": 1
+        },
+        {
+          "id": "img_01M8V9G91PR69G7R24BDN0KB3M",
+          "file": "images/portfolio/01M8V9DS6FKG6109DR7NEGY1KG/img_01M8V9G91PR69G7R24BDN0KB3M.webp",
+          "alt": "수직 사다리 설치",
+          "caption": "수직 사다리 설치",
+          "width": 1440,
+          "height": 1920,
+          "order": 2
         }
       ]
     }
